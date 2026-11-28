@@ -42,7 +42,7 @@ preview: ${preview}
 
 # ${text}
 
-## ${reflection}
+${reflection ? `## ${reflection}` : ''}
 
 ![${photo.alt}](${photo.src})
 
