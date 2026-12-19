@@ -1,374 +1,6 @@
 {
-  "generatedAt": "2026-11-22T18:16:11.511Z",
+  "generatedAt": "2026-12-19T15:41:31.985Z",
   "posts": [
-    {
-      "date": "2026-11-15",
-      "text": "There is a soothing warmth in the steady cadence of a peaceful breath.",
-      "photo": {
-        "id": "NDqsLE9aBe0",
-        "src": "https://images.unsplash.com/photo-1658989982341-0a8848cec1ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MTJ8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTM5MjM4MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "a couple of dogs",
-        "photographer": "Electron Photography",
-        "photographerUrl": "https://unsplash.com/@electronphotography?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/a-couple-of-dogs-NDqsLE9aBe0?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "there-is-a-soothing-warmth-in-the-steady-cadence-of-a"
-    },
-    {
-      "date": "2026-11-16",
-      "text": "Soft ears and gentle eyes welcome the quiet grace of today.",
-      "photo": {
-        "id": "g-Dui8tCdrI",
-        "src": "https://images.unsplash.com/photo-1600077029182-92ac8906f9a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NDd8fHB1cHB5fGVufDF8MHx8fDE3OTM5MjM4MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "brown and white corgi puppy",
-        "photographer": "fatty corgi",
-        "photographerUrl": "https://unsplash.com/@fattycorgi?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/brown-and-white-corgi-puppy-g-Dui8tCdrI?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "soft-ears-and-gentle-eyes-welcome-the-quiet-grace-of-today"
-    },
-    {
-      "date": "2026-11-17",
-      "text": "Stillness is as natural as resting in a patch of afternoon sun.",
-      "photo": {
-        "id": "EjW7Cun0UGM",
-        "src": "https://images.unsplash.com/photo-1631383015948-11aab2862c0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NDh8fGhhcHB5JTIwZG9nfGVufDF8MHx8fDE3OTM5MjM4MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "a black and white dog sticking its tongue out",
-        "photographer": "Nika Lukava",
-        "photographerUrl": "https://unsplash.com/@nika_lukava?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/a-black-and-white-dog-sticking-its-tongue-out-EjW7Cun0UGM?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "stillness-is-as-natural-as-resting-in-a-patch-of-afternoon"
-    },
-    {
-      "date": "2026-11-18",
-      "text": "A peaceful pause offers room for the mind to soften.",
-      "photo": {
-        "id": "YRgaOQkuhLE",
-        "src": "https://images.unsplash.com/photo-1654535871917-baece3920f1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MjN8fGNvcmdpfGVufDF8MHx8fDE3OTM5MjM4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "a brown and white dog laying on top of a lush green field",
-        "photographer": "AcidFern",
-        "photographerUrl": "https://unsplash.com/@acidfern?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/a-brown-and-white-dog-laying-on-top-of-a-lush-green-field-YRgaOQkuhLE?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "a-peaceful-pause-offers-room-for-the-mind-to-soften"
-    },
-    {
-      "date": "2026-11-19",
-      "text": "Slow footsteps and quiet corners invite a gentle sense of ease.",
-      "photo": {
-        "id": "1AiACL58-aQ",
-        "src": "https://images.unsplash.com/photo-1690985210626-885a2b0ba5ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8Nzh8fHB1cHB5fGVufDF8MHx8fDE3OTM5MjM4MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "a small brown dog standing on top of a lush green field",
-        "photographer": "stefanus fandhy",
-        "photographerUrl": "https://unsplash.com/@stefanusfandhy12?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/a-small-brown-dog-standing-on-top-of-a-lush-green-field-1AiACL58-aQ?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "slow-footsteps-and-quiet-corners-invite-a-gentle-sense-of"
-    },
-    {
-      "date": "2026-11-20",
-      "text": "The quiet comfort of companionship needs no words at all.",
-      "photo": {
-        "id": "lvFlpqEvuRM",
-        "src": "https://images.unsplash.com/photo-1554692918-08fa0fdc9db3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MjN8fHB1cHB5fGVufDF8MHx8fDE3OTM5MjM4MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "long-coated white and brown dog",
-        "photographer": "Alvan Nee",
-        "photographerUrl": "https://unsplash.com/@alvannee?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/long-coated-white-and-brown-dog-lvFlpqEvuRM?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "the-quiet-comfort-of-companionship-needs-no-words-at-all"
-    },
-    {
-      "date": "2026-11-21",
-      "text": "Gentle rhythms of rest bring a deep and quiet soothing.",
-      "photo": {
-        "id": "UspYqrVBsIo",
-        "src": "https://images.unsplash.com/photo-1597662942557-4087865bf476?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MzV8fHB1cHB5fGVufDF8MHx8fDE3OTM5MjM4MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "black and white short coated puppy",
-        "photographer": "Elena Mozhvilo",
-        "photographerUrl": "https://unsplash.com/@miracleday?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/black-and-white-short-coated-puppy-UspYqrVBsIo?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "gentle-rhythms-of-rest-bring-a-deep-and-quiet-soothing"
-    },
-    {
-      "date": "2026-11-22",
-      "text": "Soft warmth fills the space where worries used to be.",
-      "photo": {
-        "id": "gA3Qd2tquMc",
-        "src": "https://images.unsplash.com/photo-1518056914555-de1d7f0b3967?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NDd8fGRvZ3xlbnwxfDB8fHwxNzkzOTIzODE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "short-coated brown dog on gray cliff",
-        "photographer": "Kevin Noble",
-        "photographerUrl": "https://unsplash.com/@nobleshots?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/short-coated-brown-dog-on-gray-cliff-gA3Qd2tquMc?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "soft-warmth-fills-the-space-where-worries-used-to-be"
-    },
-    {
-      "date": "2026-11-23",
-      "text": "A calm spirit grows easily in spaces filled with quiet patience.",
-      "photo": {
-        "id": "tdQDij_KDTQ",
-        "src": "https://images.unsplash.com/photo-1539555348673-7b2cc1ee62be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NjB8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzkzOTIzODE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "dog lying on brown fabric surface",
-        "photographer": "Cloé fontaine",
-        "photographerUrl": "https://unsplash.com/@cloefontaine?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/dog-lying-on-brown-fabric-surface-tdQDij_KDTQ?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "a-calm-spirit-grows-easily-in-spaces-filled-with-quiet"
-    },
-    {
-      "date": "2026-11-24",
-      "text": "Rest comes naturally when leaning into the stillness of the moment.",
-      "photo": {
-        "id": "6EpFnNZiLZU",
-        "src": "https://images.unsplash.com/photo-1621533642341-bbfa81ee9d35?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NTN8fGNvcmdpfGVufDF8MHx8fDE3OTM5MjM4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "2 white and brown dogs on brown dirt during daytime",
-        "photographer": "Sofia Shultz",
-        "photographerUrl": "https://unsplash.com/@sofiashultzphotography?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/2-white-and-brown-dogs-on-brown-dirt-during-daytime-6EpFnNZiLZU?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "rest-comes-naturally-when-leaning-into-the-stillness-of-the"
-    },
-    {
-      "date": "2026-11-25",
-      "text": "Soft sighs and quiet companionship make the world feel safe.",
-      "reflection": "A gentle exhale breaks the silence without disturbing the calm of the room. Sitting side by side in the stillness creates a quiet sanctuary where nothing needs to be explained or fixed.",
-      "photo": {
-        "id": "44KS4XMYhbs",
-        "src": "https://images.unsplash.com/photo-1588218955664-d18f4e3056e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MTV8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTM5MjM4MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "brown long coated small dog on white textile",
-        "photographer": "Mia Anderson",
-        "photographerUrl": "https://unsplash.com/@miaandersonphotography?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/brown-long-coated-small-dog-on-white-textile-44KS4XMYhbs?utm_source=puppies_affirmations&utm_medium=referral"
-      },
-      "slug": "soft-sighs-and-quiet-companionship-make-the-world-feel-safe"
-    },
-    {
-      "date": "2026-11-26",
-      "slug": "an-unhurried-walk-begins-with-just-one-untroubled-step",
-      "text": "An unhurried walk begins with just one untroubled step.",
-      "reflection": "The path ahead unfolds at its own steady speed without demanding a sprint. Each small footfall carries a quiet persistence that turns a long trail into an easy journey.",
-      "photo": {
-        "id": "zVfQ95IwYCc",
-        "src": "https://images.unsplash.com/photo-1703733574403-e2e42e3c5bda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8OTB8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTUzNzEzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "a group of dogs playing in the grass",
-        "photographer": "Judy Beth Morris",
-        "photographerUrl": "https://unsplash.com/@judy_beth_morris_idaho?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/a-group-of-dogs-playing-in-the-grass-zVfQ95IwYCc?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "slug": "curiosity-often-wears-the-face-of-a-tilted-head-and-open",
-      "text": "Curiosity often wears the face of a tilted head and open ears.",
-      "reflection": "A sudden rustle in the leaves or a shift in afternoon light invites an unhurried look. Paying close attention to small mysteries brings a lighthearted wonder to an ordinary hour.",
-      "photo": {
-        "id": "gFu33GW-kYs",
-        "src": "https://images.unsplash.com/photo-1662430136087-23f132a375e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8Njh8fGNvcmdpfGVufDF8MHx8fDE3OTUzNzEzNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "a dog running in a yard",
-        "photographer": "Joshua Patton",
-        "photographerUrl": "https://unsplash.com/@joshuapat?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/a-dog-running-in-a-yard-gFu33GW-kYs?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "slug": "a-wet-nose-nudging-a-hand-brings-wandering-thoughts-right",
-      "text": "A wet nose nudging a hand brings wandering thoughts right back to now.",
-      "reflection": "That cool, gentle press interrupts a swirling mind without saying a word. Grounded in the immediate warmth of a shared room, tangled worries finally have space to untie.",
-      "photo": {
-        "id": "EVJZJ7_6CLY",
-        "src": "https://images.unsplash.com/photo-1693615774176-a5560f55ac49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8N3x8Z29sZGVuJTIwcmV0cmlldmVyfGVufDF8MHx8fDE3OTUzNzEzNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "a close up of a dog with a white background",
-        "photographer": "Faber Leonardo",
-        "photographerUrl": "https://unsplash.com/@faberleonardo?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/a-close-up-of-a-dog-with-a-white-background-EVJZJ7_6CLY?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "slug": "stretching-out-tired-limbs-welcomes-the-quiet-luxury-of",
-      "text": "Stretching out tired limbs welcomes the quiet luxury of letting go.",
-      "reflection": "Reaching from nose to tail releases hours of held tension in one slow wave. The solid floor holds every ounce of weight steadily without asking for anything in return.",
-      "photo": {
-        "id": "W6FESrD-M50",
-        "src": "https://images.unsplash.com/photo-1604480457798-09bc10dd3c6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NTd8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzk1MzcxMzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "golden retriever lying on floor",
-        "photographer": "Eugene Chystiakov",
-        "photographerUrl": "https://unsplash.com/@eugenechystiakov?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/golden-retriever-lying-on-floor-W6FESrD-M50?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "slug": "watching-clouds-drift-overhead-echoes-the-gentle-pace-of-a",
-      "text": "Watching clouds drift overhead echoes the gentle pace of a lazy afternoon.",
-      "reflection": "Soft shapes glide across the open sky with nowhere urgent to be. Lying still in the grass makes room for busy thoughts to slow down and see the day clearly.",
-      "photo": {
-        "id": "m_dEO_RpbhU",
-        "src": "https://images.unsplash.com/photo-1594099691860-c940b5768c45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NTh8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTUzNzEzNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "white pomeranian puppy in close up photography",
-        "photographer": "Cristina Anne Costello",
-        "photographerUrl": "https://unsplash.com/@lightupphotos?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/white-pomeranian-puppy-in-close-up-photography-m_dEO_RpbhU?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "slug": "soft-snoring-in-the-corner-creates-a-soundtrack-of-absolute",
-      "text": "Soft snoring in the corner creates a soundtrack of absolute security.",
-      "reflection": "Each gentle, rhythmic rumble signals that the house is completely at peace. When rest comes that easily nearby, the whole room settles into a calmer breath.",
-      "photo": {
-        "id": "uLwxw2z-1KE",
-        "src": "https://images.unsplash.com/photo-1631925834699-74cd2a5ad762?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NTF8fGhhcHB5JTIwZG9nfGVufDF8MHx8fDE3OTUzNzEzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "a close up of a dog with its mouth open",
-        "photographer": "Yasmine Duchesne",
-        "photographerUrl": "https://unsplash.com/@y_duchesne?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/a-close-up-of-a-dog-with-its-mouth-open-uLwxw2z-1KE?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "slug": "the-scent-of-damp-earth-and-green-grass-tells-a-story-of-the",
-      "text": "The scent of damp earth and green grass tells a story of the changing seasons.",
-      "reflection": "Cool morning air carries subtle traces of soil, clover, and fallen leaves. Lingering along a familiar yard reveals the quiet continuity of the turning year.",
-      "photo": {
-        "id": "b7MWU185w3s",
-        "src": "https://images.unsplash.com/photo-1581703234664-6ca8d94cbdbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NTN8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzk1MzcxMzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "golden retriever running on green grass field during daytime",
-        "photographer": "Michelle Huber",
-        "photographerUrl": "https://unsplash.com/@mh_fotografie_design?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/golden-retriever-running-on-green-grass-field-during-daytime-b7MWU185w3s?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "slug": "a-wagging-tail-speaks-a-language-of-pure-uncalculated",
-      "text": "A wagging tail speaks a language of pure, uncalculated gladness.",
-      "reflection": "Happiness does not wait for a grand occasion or a finished checklist. Sometimes a simple greeting at the doorway carries all the warmth an afternoon needs.",
-      "photo": {
-        "id": "buAC91Re1Sw",
-        "src": "https://images.unsplash.com/photo-1760210042929-70a2f7706363?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MzN8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTUzNzEzNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "Two puppies carrying a stick in a grassy field",
-        "photographer": "Laura Roberts",
-        "photographerUrl": "https://unsplash.com/@lroberts067?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/two-puppies-carrying-a-stick-in-a-grassy-field-buAC91Re1Sw?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "slug": "golden-hour-light-turns-an-ordinary-rug-into-a-cozy-haven",
-      "text": "Golden hour light turns an ordinary rug into a cozy haven.",
-      "reflection": "Late afternoon sunbeams stretch slowly across the woven fibers in warm amber bands. Settling into that glowing patch brings the busy day to a gentle, unhurried close.",
-      "photo": {
-        "id": "LATYeZyw88c",
-        "src": "https://images.unsplash.com/photo-1554456854-55a089fd4cb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MTB8fGRvZ3xlbnwxfDB8fHwxNzk1MzcxMzYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "medium short-coated white dog lying on green grass field",
-        "photographer": "Angel Luciano",
-        "photographerUrl": "https://unsplash.com/@roaming_angel?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/medium-short-coated-white-dog-lying-on-green-grass-field-LATYeZyw88c?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "slug": "leaning-against-a-trusted-shoulder-feels-like-the-definition",
-      "text": "Leaning against a trusted shoulder feels like the definition of belonging.",
-      "reflection": "Resting full weight beside a steady friend takes no effort at all. Even when the road ahead feels uncertain, shared quiet makes standing firm feel effortless.",
-      "photo": {
-        "id": "8eUWlf86RNI",
-        "src": "https://images.unsplash.com/photo-1576944184764-3186cba58d31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NjR8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTUzNzEzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "selective focus photography of brown puppy on green grass",
-        "photographer": "mtsjrdl",
-        "photographerUrl": "https://unsplash.com/@mtsjrdl?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/selective-focus-photography-of-brown-puppy-on-green-grass-8eUWlf86RNI?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "slug": "chasing-falling-autumn-leaves-brings-a-burst-of-playful",
-      "text": "Chasing falling autumn leaves brings a burst of playful spontaneity.",
-      "reflection": "Swirling gusts send crisp red and gold leaves dancing across the lawn. Leaping after a tumbling breeze turns a cool afternoon into pure, unscripted fun.",
-      "photo": {
-        "id": "aAkGHwR5B0s",
-        "src": "https://images.unsplash.com/photo-1677758172752-ff1203eda261?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NjV8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTUzNzEzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "a dog running with a tennis ball in its mouth",
-        "photographer": "Jan Gustavsson",
-        "photographerUrl": "https://unsplash.com/@ageror?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/a-dog-running-with-a-tennis-ball-in-its-mouth-aAkGHwR5B0s?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-07",
-      "slug": "a-shaded-porch-offers-a-front-row-seat-to-the-gentle-breeze",
-      "text": "A shaded porch offers a front-row seat to the gentle breeze.",
-      "reflection": "Cool wooden steps and rustling leaves create a peaceful pause away from the midday glare. Sitting undisturbed in the shade gives a busy mind room to process the day.",
-      "photo": {
-        "id": "hCvbUBqa7yo",
-        "src": "https://images.unsplash.com/photo-1610260972723-6a7081b0d8c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NDR8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzk1MzcxMzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "golden retriever on rocky shore during daytime",
-        "photographer": "Lei Jiang",
-        "photographerUrl": "https://unsplash.com/@lj333?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/golden-retriever-on-rocky-shore-during-daytime-hCvbUBqa7yo?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "slug": "curling-into-a-tight-circle-honors-the-ancient-instinct-to",
-      "text": "Curling into a tight circle honors the ancient instinct to feel cozy.",
-      "reflection": "Tucking nose to tail creates a self-contained pocket of warmth against a cool room. Folding inward brings a quiet sense of completion after a full day.",
-      "photo": {
-        "id": "RU0s4s1kBL4",
-        "src": "https://images.unsplash.com/photo-1764660156230-2f3c28730e44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8Mzh8fGNvcmdpfGVufDF8MHx8fDE3OTUzNzEzNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "Two happy corgis sitting on a chair",
-        "photographer": "Alvan Nee",
-        "photographerUrl": "https://unsplash.com/@alvannee?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/two-happy-corgis-sitting-on-a-chair-RU0s4s1kBL4?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "slug": "gazing-out-the-window-turns-a-rainy-morning-into-a",
-      "text": "Gazing out the window turns a rainy morning into a contemplation of mist.",
-      "reflection": "Droplets trace slow paths down the pane while fog softens the yard outside. Watching the rain fall quietly makes room to accept things as they are and plan calmly.",
-      "photo": {
-        "id": "zVak9ZN3yN4",
-        "src": "https://images.unsplash.com/photo-1630283234069-73044bf08fea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MjB8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTUzNzEzNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "brown and white long coated small dog on green grass field",
-        "photographer": "Bonnie Kittle",
-        "photographerUrl": "https://unsplash.com/@bonniekdesign?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/brown-and-white-long-coated-small-dog-on-green-grass-field-zVak9ZN3yN4?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "slug": "a-soft-scratch-behind-the-ears-unlocks-a-contented-melting",
-      "text": "A soft scratch behind the ears unlocks a contented melting into the floor.",
-      "reflection": "Gentle fingertips find the exact spot where lingering stiffness fades away. Eyelids droop as a wave of easy comfort settles from head to paw.",
-      "photo": {
-        "id": "EV9_vVMZTcg",
-        "src": "https://images.unsplash.com/photo-1601758176481-e81a6b713126?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NzN8fGRvZ3xlbnwxfDB8fHwxNzk1MzcxMzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "white and brown short coated dog on brown rock near body of water during daytime",
-        "photographer": "Chewy",
-        "photographerUrl": "https://unsplash.com/@chewy?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/white-and-brown-short-coated-dog-on-brown-rock-near-body-of-water-during-daytime-EV9_vVMZTcg?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "slug": "paws-tapping-gently-on-wooden-floors-mark-the-familiar",
-      "text": "Paws tapping gently on wooden floors mark the familiar rhythm of home.",
-      "reflection": "Soft clicks along the hallway map out a steady, unhurried presence nearby. That comforting cadence turns an ordinary house into a place of quiet reassurance.",
-      "photo": {
-        "id": "GvhSUEN-Lm8",
-        "src": "https://images.unsplash.com/photo-1477868433719-7c5f2731b310?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NTl8fGRvZ3xlbnwxfDB8fHwxNzk1MzcxMzYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-        "alt": "grayscale photography of short-coated dog",
-        "photographer": "Atanas Teodosiev",
-        "photographerUrl": "https://unsplash.com/@teodosiev?utm_source=puppies_affirmations&utm_medium=referral",
-        "photoUrl": "https://unsplash.com/photos/grayscale-photography-of-short-coated-dog-GvhSUEN-Lm8?utm_source=puppies_affirmations&utm_medium=referral"
-      }
-    },
     {
       "date": "2026-12-12",
       "slug": "resting-a-chin-on-a-crossed-pair-of-paws-signals-total",
@@ -437,6 +69,300 @@
         "photographer": "Csaba Talaber",
         "photographerUrl": "https://unsplash.com/@talabcsab?utm_source=puppies_affirmations&utm_medium=referral",
         "photoUrl": "https://unsplash.com/photos/tricolor-beagle-on-grass-0olig3tPh0E?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "finding-your-stride-again-takes-time-but-every-single-step",
+      "text": "Finding your stride again takes time, but every single step counts.",
+      "reflection": "Perseverance isn't about rushing toward the finish line. It is simply about putting one paw in front of the other, trusting that steady effort always leads somewhere meaningful.",
+      "photo": {
+        "id": "yP2fN7QKetY",
+        "src": "https://images.unsplash.com/photo-1598275824947-a5b9a0bd6bd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NDN8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzk3Njk0ODg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "golden retriever lying on green grass field during daytime",
+        "photographer": "Aleksandra Saługa",
+        "photographerUrl": "https://unsplash.com/@olcziks?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/golden-retriever-lying-on-green-grass-field-during-daytime-yP2fN7QKetY?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "stopping-to-observe-a-leaf-rustling-in-the-grass-opens-a",
+      "text": "Stopping to observe a leaf rustling in the grass opens a doorway to wonder.",
+      "reflection": "Sometimes the smallest details hold the most profound beauty. Letting curiosity take the lead makes the whole world feel newly discovered.",
+      "photo": {
+        "id": "wFkQ7efQ0Qw",
+        "src": "https://images.unsplash.com/photo-1746483966037-c3c9e6374e08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MzZ8fHB1cHB5fGVufDF8MHx8fDE3OTc2MTE4ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "A cute french bulldog wearing a green jacket",
+        "photographer": "Karsten Winegeart",
+        "photographerUrl": "https://unsplash.com/@_karsten?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/a-cute-french-bulldog-wearing-a-green-jacket-wFkQ7efQ0Qw?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "slug": "stepping-back-into-a-quiet-room-allows-the-dust-of-the-day",
+      "text": "Stepping back into a quiet room allows the dust of the day to finally settle.",
+      "reflection": "Quiet moments provide the space needed to accept things as they are. Looking inward helps make sense of it all before moving forward.",
+      "photo": {
+        "id": "4vj_MA4li58",
+        "src": "https://images.unsplash.com/photo-1731350560429-dc7c3e9b82a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8Mjd8fGNvcmdpfGVufDF8MHx8fDE3OTc2MTE4ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "A corgi dog laying in a pile of leaves",
+        "photographer": "Vlad D",
+        "photographerUrl": "https://unsplash.com/@hiking_corgi?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/a-corgi-dog-laying-in-a-pile-of-leaves-4vj_MA4li58?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "slug": "a-gentle-nose-poke-can-snap-wandering-thoughts-back-to-the",
+      "text": "A gentle nose poke can snap wandering thoughts back to the present moment.",
+      "reflection": "The here and now is the only place where true peace lives. Letting go of what was and what might be feels deeply grounding.",
+      "photo": {
+        "id": "v3-zcCWMjgM",
+        "src": "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8Nnx8ZG9nfGVufDF8MHx8fDE3OTc2MTE4ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "adult chocolate Labrador retriever",
+        "photographer": "James Barker",
+        "photographerUrl": "https://unsplash.com/@barkernotbaker?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/adult-chocolate-labrador-retriever-v3-zcCWMjgM?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "stretching-out-tired-legs-is-a-paws-itive-way-to-embrace-the",
+      "text": "Stretching out tired legs is a paws-itive way to embrace the luxury of rest.",
+      "reflection": "There is profound wisdom in knowing when to pause. Letting go of tension opens the door to complete relaxation.",
+      "photo": {
+        "id": "Zn5chZcnFRA",
+        "src": "https://images.unsplash.com/photo-1600077106724-946750eeaf3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MTV8fHB1cHB5fGVufDF8MHx8fDE3OTc2OTQ4ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "brown and white short coated dog lying on white surface",
+        "photographer": "fatty corgi",
+        "photographerUrl": "https://unsplash.com/@fattycorgi?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/brown-and-white-short-coated-dog-lying-on-white-surface-Zn5chZcnFRA?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "slug": "watching-dust-motes-dance-in-a-sunbeam-mirrors-the-unhurried",
+      "text": "Watching dust motes dance in a sunbeam mirrors the unhurried pace of the afternoon.",
+      "reflection": "Time seems to soften when nothing else demands attention. Moments like this invite a deep, untroubled exhale.",
+      "photo": {
+        "id": "X0V0gpaf1Mc",
+        "src": "https://images.unsplash.com/photo-1729175230010-00c7d2608746?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8ODh8fGNvcmdpfGVufDF8MHx8fDE3OTc2MTE4ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "A woman walking a dog and a baby in a stroller",
+        "photographer": "Naomi Liu",
+        "photographerUrl": "https://unsplash.com/@naomiliu1020?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/a-woman-walking-a-dog-and-a-baby-in-a-stroller-X0V0gpaf1Mc?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "slug": "the-rhythmic-sound-of-gentle-breathing-creates-a-sanctuary",
+      "text": "The rhythmic sound of gentle breathing creates a sanctuary of absolute security.",
+      "reflection": "Safety often looks like a cozy corner and a familiar presence. The noise of the outside world fades into total irrelevance.",
+      "photo": {
+        "id": "JFKuDbNjkk4",
+        "src": "https://images.unsplash.com/photo-1662328778164-058798d8ccb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NDV8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzk3Njk0ODg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "a dog running in a grassy area",
+        "photographer": "Cezar Sampaio",
+        "photographerUrl": "https://unsplash.com/@cezarsmpio?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/a-dog-running-in-a-grassy-area-JFKuDbNjkk4?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "slug": "the-earthy-scent-of-rain-on-soil-tells-an-old-and-comforting",
+      "text": "The earthy scent of rain on soil tells an old and comforting story.",
+      "reflection": "Nature has its own unchanging rhythm that reassures the heart. Change is simply another phase of a beautiful cycle.",
+      "photo": {
+        "id": "z_axtx66T1w",
+        "src": "https://images.unsplash.com/photo-1662329043410-0b289ec14f14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NjZ8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzk3NjExODg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "a dog running in a grassy area",
+        "photographer": "Cezar Sampaio",
+        "photographerUrl": "https://unsplash.com/@cezarsmpio?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/a-dog-running-in-a-grassy-area-z_axtx66T1w?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "slug": "a-tail-wagging-in-pure-delight-speaks-volumes-without",
+      "text": "A tail wagging in pure delight speaks volumes without uttering a single word.",
+      "reflection": "Uncomplicated joy is contagious and brightens the entire room. Happiness is often found in the simplest expressions.",
+      "photo": {
+        "id": "znw59XddV20",
+        "src": "https://images.unsplash.com/photo-1759530967637-f3133ebbeff1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NzZ8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTc2MTE4ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "A happy puppy runs on the grass",
+        "photographer": "Laura Roberts",
+        "photographerUrl": "https://unsplash.com/@lroberts067?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/a-happy-puppy-runs-on-the-grass-znw59XddV20?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "golden-sunlight-turns-an-ordinary-patch-of-floor-into-a",
+      "text": "Golden sunlight turns an ordinary patch of floor into a treasured haven.",
+      "reflection": "Perspective transforms the mundane into something extraordinary. Warmth and light are always waiting to be noticed.",
+      "photo": {
+        "id": "i1AS4tkfbj4",
+        "src": "https://images.unsplash.com/photo-1453487977089-77350a275ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8Njh8fGhhcHB5JTIwZG9nfGVufDF8MHx8fDE3OTc2MTE4ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "adult tan and black German shepherd",
+        "photographer": "Shumilov Ludmila",
+        "photographerUrl": "https://unsplash.com/@lsfineartphotography?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/adult-tan-and-black-german-shepherd-i1AS4tkfbj4?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "slug": "resting-against-a-loyal-friend-makes-the-whole-world-feel",
+      "text": "Resting against a loyal friend makes the whole world feel steady and secure.",
+      "reflection": "Belonging is often felt rather than explained. Companionship creates an anchor during life's shifting tides.",
+      "photo": {
+        "id": "BA_bjyxvoNQ",
+        "src": "https://images.unsplash.com/photo-1524060814534-c8540185978d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8ODZ8fGRvZ3xlbnwxfDB8fHwxNzk3NjExODgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "photography of three playing dogs on grass field",
+        "photographer": "Al Lucca",
+        "photographerUrl": "https://unsplash.com/@al_lucca?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/photography-of-three-playing-dogs-on-grass-field-BA_bjyxvoNQ?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "slug": "chasing-a-breeze-through-tall-grass-brings-a-delightful",
+      "text": "Chasing a breeze through tall grass brings a delightful burst of playful energy.",
+      "reflection": "Playfulness keeps the spirit light and nimble. Joy doesn't need a reason; it simply needs to be felt.",
+      "photo": {
+        "id": "IVm_22KRuQU",
+        "src": "https://images.unsplash.com/photo-1646080524846-bea654f59832?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MjN8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzk3NjExODgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "a close up of a dog's nose and nose",
+        "photographer": "Pancrazio Auteri",
+        "photographerUrl": "https://unsplash.com/@pancrazio?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/a-close-up-of-a-dogs-nose-and-nose-IVm_22KRuQU?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "slug": "a-shaded-porch-offers-a-front-row-seat-to-the-quiet",
+      "text": "A shaded porch offers a front-row seat to the quiet breathing of the neighborhood.",
+      "reflection": "Observing the world go by from a safe harbor invites contemplation. Stillness is a gentle teacher.",
+      "photo": {
+        "id": "67vsZ_nGKEE",
+        "src": "https://images.unsplash.com/photo-1563799774092-1d34bba8b024?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NTd8fGhhcHB5JTIwZG9nfGVufDF8MHx8fDE3OTc2MTE4ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "photo of white and brown coated dog",
+        "photographer": "𝕶𝖚𝖒𝖆𝖘 𝕿𝖆𝖛𝖊𝖗𝖓𝖊",
+        "photographerUrl": "https://unsplash.com/@kumas_taverne?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/photo-of-white-and-brown-coated-dog-67vsZ_nGKEE?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "slug": "curling-into-a-cozy-nook-honors-the-ancient-art-of-self",
+      "text": "Curling into a cozy nook honors the ancient art of self-soothing.",
+      "reflection": "Creating a snug space is a loving act of self-care. It tells the nervous system that everything is alright.",
+      "photo": {
+        "id": "S_8Z2bfC-Os",
+        "src": "https://images.unsplash.com/photo-1614339548353-d8e9e871ad43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NjN8fHB1cHB5fGVufDF8MHx8fDE3OTc2MTE4ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "yellow labrador retriever puppy lying on green grass field during daytime",
+        "photographer": "Michael",
+        "photographerUrl": "https://unsplash.com/@michael75?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/yellow-labrador-retriever-puppy-lying-on-green-grass-field-during-daytime-S_8Z2bfC-Os?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "slug": "gazing-out-at-a-misty-morning-turns-solitude-into-a-peaceful",
+      "text": "Gazing out at a misty morning turns solitude into a peaceful meditation.",
+      "reflection": "Foggy days invite introspection and quiet reflection. There is beauty in the things left half-hidden.",
+      "photo": {
+        "id": "cp2HCVzguw4",
+        "src": "https://images.unsplash.com/photo-1583091618471-56becbdb1c00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8Mzl8fHB1cHB5fGVufDF8MHx8fDE3OTc2MTE4ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "brown curly haired dog on green grass field",
+        "photographer": "Afra Ramió",
+        "photographerUrl": "https://unsplash.com/@afrarpics?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/brown-curly-haired-dog-on-green-grass-field-cp2HCVzguw4?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "slug": "a-scratch-behind-the-ears-unlocks-a-state-of-utter-melting",
+      "text": "A scratch behind the ears unlocks a state of utter, melting bliss.",
+      "reflection": "Simple kindness has the power to melt away tension instantly. Gratitude shows up in soft sighs and relaxed muscles.",
+      "photo": {
+        "id": "_XbNCkQrRd0",
+        "src": "https://images.unsplash.com/photo-1556647034-7aa9a4ea7437?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8MTV8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzk3NjExODgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "golden retriever",
+        "photographer": "Helena Lopes",
+        "photographerUrl": "https://unsplash.com/@helenalopesph?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/golden-retriever-_XbNCkQrRd0?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "slug": "tapping-paws-on-hardwood-floors-mark-the-comforting-rhythm",
+      "text": "Tapping paws on hardwood floors mark the comforting rhythm of coming home.",
+      "reflection": "Familiar sounds create a melody of safety and belonging. Sanctuary is wherever you feel entirely accepted.",
+      "photo": {
+        "id": "rbzyhs2zubM",
+        "src": "https://images.unsplash.com/photo-1660836251834-6bb7538d44f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8Njh8fGdvbGRlbiUyMHJldHJpZXZlcnxlbnwxfDB8fHwxNzk3NjExODg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "a dog with its mouth open",
+        "photographer": "Steve Smith",
+        "photographerUrl": "https://unsplash.com/@varrak?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/a-dog-with-its-mouth-open-rbzyhs2zubM?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "slug": "resting-a-heavy-chin-on-crossed-paws-signals-complete-and",
+      "text": "Resting a heavy chin on crossed paws signals complete and utter peace.",
+      "reflection": "Letting go of the day's responsibilities brings a wave of relief. There is nothing left to prove or manage right now.",
+      "photo": {
+        "id": "Uyn3kXAaZX8",
+        "src": "https://images.unsplash.com/photo-1606833694770-40a04762ac16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NTN8fHB1cHB5fGVufDF8MHx8fDE3OTc2MTE4ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "white and brown short coated puppy lying on brown wooden floor",
+        "photographer": "Ben Michel",
+        "photographerUrl": "https://unsplash.com/@benjmic?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/white-and-brown-short-coated-puppy-lying-on-brown-wooden-floor-Uyn3kXAaZX8?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "slug": "fuzzy-fur-catching-the-warm-glow-of-a-lamp-makes-the-room",
+      "text": "Fuzzy fur catching the warm glow of a lamp makes the room feel deeply inviting.",
+      "reflection": "Indoor comfort creates a bubble against the chill outside. Soft light transforms a simple evening into something magical.",
+      "photo": {
+        "id": "qNOmL4wuZuA",
+        "src": "https://images.unsplash.com/photo-1564424131516-c76a81dc5e41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8Nzl8fGhhcHB5JTIwZG9nfGVufDF8MHx8fDE3OTc2MTE4ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "brown and white Jack Russell on pavement",
+        "photographer": "𝕶𝖚𝖒𝖆𝖘 𝕿𝖆𝖛𝖊𝖗𝖓𝖊",
+        "photographerUrl": "https://unsplash.com/@kumas_taverne?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/brown-and-white-jack-russell-on-pavement-qNOmL4wuZuA?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "slug": "basking-on-a-warm-deck-plank-celebrates-the-unhurried-joy-of",
+      "text": "Basking on a warm deck plank celebrates the unhurried joy of simple warmth.",
+      "reflection": "Appreciating basic comforts keeps the heart content. The sun asks for nothing in return for its gentle heat.",
+      "photo": {
+        "id": "iAQigYzaYlU",
+        "src": "https://images.unsplash.com/photo-1764796948715-8e12bfe02e39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8NzF8fHB1cHBpZXMlMjBwbGF5aW5nfGVufDF8MHx8fDE3OTc2MTE4ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "Three adorable puppies sitting together outdoors",
+        "photographer": "Alisa Gingerich",
+        "photographerUrl": "https://unsplash.com/@alisagingerich?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/three-adorable-puppies-sitting-together-outdoors-iAQigYzaYlU?utm_source=puppies_affirmations&utm_medium=referral"
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "slug": "a-contagious-yawn-ripples-across-the-room-reminding-everyone",
+      "text": "A contagious yawn ripples across the room, reminding everyone to slow down.",
+      "reflection": "Rest is meant to be shared and embraced collectively. Softening up is a gift you give to yourself and others.",
+      "photo": {
+        "id": "KKtuRtGkDys",
+        "src": "https://images.unsplash.com/photo-1612774412771-005ed8e861d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTIzOTIzfDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwcmV0cmlldmVyfGVufDF8MHx8fDE3OTc2MTE4ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "golden retriever on gray rock during daytime",
+        "photographer": "Enis Yavuz",
+        "photographerUrl": "https://unsplash.com/@enisyavuz?utm_source=puppies_affirmations&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/golden-retriever-on-gray-rock-during-daytime-KKtuRtGkDys?utm_source=puppies_affirmations&utm_medium=referral"
       }
     }
   ]
