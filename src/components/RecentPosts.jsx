@@ -44,7 +44,7 @@ export default function RecentPosts({ posts }) {
           <ol className="pa-fab-list">
             {posts.map((post) => (
               <li key={post.date}>
-                <a href={postPath(post)}>
+                <a href={postPath(post) + "/"}>
                   <span className="pa-fab-date">{shortDate.format(new Date(`${post.date}T12:00:00Z`))}</span>
                   <span className="pa-fab-text">{post.text}</span>
                 </a>
