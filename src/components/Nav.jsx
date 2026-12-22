@@ -12,7 +12,7 @@ export default function Nav({ themeKey, onSelectTheme, onOpenNewsletter }) {
 
       <div className="pa-nav-links">
         <a href="/affirmations/">Archive</a>
-        <a href="/about">About</a>
+        <a href="/about/">About</a>
       </div>
 
       <div className="pa-nav-actions">

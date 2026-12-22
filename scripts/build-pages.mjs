@@ -61,7 +61,7 @@ function socialTags({ title, description, url, type, image = OG_IMAGE, width = O
   return [
     `<meta name="description" content="${esc(description)}" />`,
     `<meta name="keywords" content="${esc(KEYWORDS.join(', '))}" />`,
-    `<link rel="canonical" href="${esc(url)}" />`,
+    `<link rel="canonical" href="${esc(url)}/" />`,
     `<meta property="og:type" content="${type}" />`,
     `<meta property="og:site_name" content="${esc(SITE_NAME)}" />`,
     `<meta property="og:title" content="${esc(title)}" />`,
@@ -121,15 +121,15 @@ const header = () =>
         <a class="pa-static-brand" href="/">${esc(SITE_NAME)}</a>
         <nav class="pa-static-nav" aria-label="Site">
           <a href="/affirmations/">Archive</a>
-          <a href="/about">About</a>
-          <a href="/advertise">Advertise</a>
+          <a href="/about/">About</a>
+          <a href="/advertise/">Advertise</a>
         </nav>
       </header>`;
 
 function recentList(posts) {
   if (posts.length === 0) return '';
   const items = posts
-    .map((p) => `<li><a href="${esc(postPath(p))}">${esc(p.text)}</a> <span>${esc(prettyDate(p.date))}</span></li>`)
+    .map((p) => `<li><a href="${esc(postPath(p))}/">${esc(p.text)}</a> <span>${esc(prettyDate(p.date))}</span></li>`)
     .join('\n          ');
   return `<nav class="pa-recent" aria-label="Recent affirmations">
         <h2 class="pa-section-kicker">Recent affirmations</h2>
@@ -297,10 +297,10 @@ async function writePins(posts) {
 function sitemap(posts) {
   const entries = [
     `  <url><loc>${SITE_URL}/</loc></url>`,
-    `  <url><loc>${absoluteUrl('/affirmations/')}</loc></url>`,
-    `  <url><loc>${absoluteUrl('/about')}</loc></url>`,
-    `  <url><loc>${absoluteUrl('/advertise')}</loc></url>`,
-    ...posts.map((p) => `  <url><loc>${postUrl(p)}</loc><lastmod>${p.date}</lastmod></url>`),
+    `  <url><loc>${absoluteUrl('/affirmations/')}/</loc></url>`,
+    `  <url><loc>${absoluteUrl('/about')}/</loc></url>`,
+    `  <url><loc>${absoluteUrl('/advertise')}/</loc></url>`,
+    ...posts.map((p) => `  <url><loc>${postUrl(p)}/</loc><lastmod>${p.date}</lastmod></url>`),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

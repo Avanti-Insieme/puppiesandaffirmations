@@ -135,7 +135,7 @@ export default function App() {
               that would provide daily affirmations and photos.
               Some days that's all the comfort a browser tab needs to offer.
             </p>
-            <p className="pa-about-link"><a href="/about">Read more about this site</a> · <a href="/affirmations/">Browse the archive</a></p>
+            <p className="pa-about-link"><a href="/about/">Read more about this site</a> · <a href="/affirmations/">Browse the archive</a></p>
           </div>
           <AdSlot
             size="rectangle"

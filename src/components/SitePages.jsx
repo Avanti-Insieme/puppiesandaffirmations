@@ -69,7 +69,7 @@ export function ArchivePage({ posts }) {
       <ol className="pa-archive-list">
         {newestFirst.map((post) => (
           <li key={post.date}>
-            <a href={postPath(post)}>{post.text}</a>
+            <a href={postPath(post) + "/"}>{post.text}</a>
             <span>{prettyDate(post.date)}</span>
           </li>
         ))}
